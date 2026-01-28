@@ -1,3 +1,4 @@
+#MarlynNovas & EmirethSoto
 def add (m,e):
     return m + e
 
@@ -19,27 +20,29 @@ print("4. Divide")
 while True:
     option= input("Enter your preferred mathemathical choice: ")
 
-    if choice in ('1','2', '3', '4'):
+    if option in ('1','2', '3', '4'):
         try:
             number1 = float(input("Enter the first number: "))
-            number2: float(input("Enter second number:  "))
+            number2= float(input("Enter second number:  "))
         except ValueError:
-            print("Pls insert a number, without commas or cspecial characters!!!")
+            print("Pls insert a number, without commas or special characters!!!")
             continue 
 
         if option == '1':
-            print(add(number1, number2))
+            print("Resultado", add(number1, number2))
 
         elif option == '2':
-            print(subtract(number1, number2))
+            print("Resultado", subtract(number1, number2))
+
+        elif option == '3':
+            print("Resultado", multiply(number1, number2))
+
+        elif option == '4':
+            print("Resultado", divide(number1, number2))
 
         
         next_calculation = input("Let's do next calculation? (yes/no): ")
-        if next_calculation == "yes": 
-            continue 
         if next_calculation == "no":
           break
-    else:
-        print("Invalid Input")
-
-print("done")
+        else:
+            print("Please choose 1, 2, 3, or 4.")
