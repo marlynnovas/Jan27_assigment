@@ -27,9 +27,6 @@ while True:
         elif option == '2':
             print(subtract(number1, number2))
 
-        
-        # check if user wants another calculation
-        # break the while loop if answer is no
         next_calculation = input("Let's do next calculation? (yes/no): ")
         if next_calculation == "yes": 
             continue 
