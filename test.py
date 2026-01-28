@@ -4,6 +4,12 @@ def add (m,e):
 def subtract(m,e):
     return m - e
 
+def multiply(m,e):
+    return m*e 
+
+def divide(m,e):
+    return m/e
+
 print("Select operation")
 print("1. Add")
 print("2. Subtract")
@@ -27,6 +33,7 @@ while True:
         elif option == '2':
             print(subtract(number1, number2))
 
+        
         next_calculation = input("Let's do next calculation? (yes/no): ")
         if next_calculation == "yes": 
             continue 
@@ -34,3 +41,5 @@ while True:
           break
     else:
         print("Invalid Input")
+
+print("done")
